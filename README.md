@@ -4,7 +4,7 @@
 
 **Frontend Developer · Angular · Vue.js · TypeScript · AI integrations**
  
-I'm a **Frontend Developer with 9+ years of experience**, based in **Białystok, Poland**, focused on building high-performance and user-friendly web interfaces. Currently at **Viseven**, building MarTech SaaS for the pharmaceutical industry.
+I'm a **Frontend Developer with 9+ years of experience**, based in **Białystok, Poland**, focused on building high-performance and user-friendly web interfaces. I have commercial experience across **MarTech**, **pharma / life sciences** and **telecommunications** projects.
  
 Core expertise centers on **Angular** and **Vue.js** (Vue 2 / Vue 3), backed by **TypeScript** and modern JavaScript, with a focus on maintainable front-end architectures that solve real business problems. 
 
